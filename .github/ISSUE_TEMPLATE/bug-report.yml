@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a reproducible browser-tool or public-documentation problem with redacted, publicly safe text only.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub Issues are public. Do not attach files or include logs, credentials, tokens, local paths, save files, server information, complete configurations, or executables.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: "Example: Chrome 126, Firefox 128, Safari 17."
+      placeholder: Browser and version
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      description: "Example: Windows 11, macOS 14, Ubuntu 24.04."
+      placeholder: Operating system and version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List only the publicly safe interface steps. Do not paste file contents or private data.
+      placeholder: |
+        1. Opened ...
+        2. Selected ...
+        3. Chose ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect the browser tool or page to do?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Use a short redacted description only.
+    validations:
+      required: true
+  - type: textarea
+    id: public-context
+    attributes:
+      label: Publicly safe, redacted context (optional)
+      description: Add only information that is safe to publish permanently. Do not attach files.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy-confirmation
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I did not include raw logs, credentials, tokens, local paths, save files, server information, or executable files.
+          required: true
+        - label: I understand that GitHub issues are public.
+          required: true
