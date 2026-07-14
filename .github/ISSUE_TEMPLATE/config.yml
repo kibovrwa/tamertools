@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Submit a solved case
+    url: https://tamertools.gg/submit-a-solved-case/
+    about: Use the TamerTools solved-case path, not a public GitHub Issue. Send only inspected and redacted material.
+  - name: Privacy boundary
+    url: https://tamertools.gg/privacy/
+    about: Read how browser-local analysis differs from a voluntary email or a public GitHub Issue.
